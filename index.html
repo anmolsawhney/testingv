@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💕 Roots & Tri's Virtual Dinner Date 💕</title>
+    <meta name="description" content="A special Valentine's Day virtual dinner date invitation for Tri from Roots">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Lora:ital,wght@0,400;0,500;1,400&family=Great+Vibes&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Floating Hearts Background -->
+    <div class="hearts-container" id="heartsContainer"></div>
+
+    <!-- ============ PAGE 1: Movie Selection ============ -->
+    <div id="page-home" class="page active">
+        <header class="hero-header">
+            <h1 class="hero-title">
+                <span class="script-font">Happy Valentine's Day,</span>
+                <span class="name-highlight">Tri</span> 💕
+            </h1>
+            <p class="hero-subtitle">
+                I have planned a cozy virtual dinner date for us tonight!
+                <br>But first... let's pick a movie to watch together while cuddling 🎬✨
+            </p>
+        </header>
+
+        <h2 class="section-title">Pick Our Movie Night Film</h2>
+        <p class="section-sub">Click on any movie to continue</p>
+
+        <div class="movies-grid">
+            <!-- Silver Linings Playbook -->
+            <div class="movie-card" onclick="selectMovie('silver-linings')">
+                <div class="movie-poster-wrapper">
+                    <img src="images/silver_linings.png" alt="Silver Linings Playbook" class="movie-poster">
+                    <div class="poster-overlay">
+                        <span class="watch-btn">Pick This 🎬</span>
+                    </div>
+                </div>
+                <div class="movie-info">
+                    <h3 class="movie-title">Silver Linings Playbook</h3>
+                    <p class="movie-synopsis">
+                        After losing everything — his house, his job, and his wife — Pat moves back in with his parents
+                        and tries to rebuild his life.
+                        He meets Tiffany, a mysterious woman with problems of her own, who offers to help him reconnect
+                        with his wife if he'll do something for her in return.
+                        As they spend more time together, their deal turns into an unexpected bond filled with humor and
+                        raw emotion.
+                        It's a heartwarming story about finding hope and love in the most unlikely places.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Pride & Prejudice -->
+            <div class="movie-card" onclick="selectMovie('pride-prejudice')">
+                <div class="movie-poster-wrapper">
+                    <img src="images/pride_prejudice.png" alt="Pride & Prejudice" class="movie-poster">
+                    <div class="poster-overlay">
+                        <span class="watch-btn">Pick This 🎬</span>
+                    </div>
+                </div>
+                <div class="movie-info">
+                    <h3 class="movie-title">Pride & Prejudice</h3>
+                    <p class="movie-synopsis">
+                        In the English countryside, the spirited Elizabeth Bennet navigates society's expectations while
+                        clashing with the proud and seemingly arrogant Mr. Darcy.
+                        What begins as mutual dislike slowly transforms as they look beyond first impressions and
+                        discover deeper truths about each other.
+                        With her family's future on the line and societal pressures mounting, Elizabeth must choose
+                        between convention and her own heart.
+                        It's a timeless tale of love overcoming pride, prejudice, and everything in between.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Qarib Qarib Singlle -->
+            <div class="movie-card" onclick="selectMovie('qarib-qarib')">
+                <div class="movie-poster-wrapper">
+                    <img src="images/qarib_qarib.png" alt="Qarib Qarib Singlle" class="movie-poster">
+                    <div class="poster-overlay">
+                        <span class="watch-btn">Pick This 🎬</span>
+                    </div>
+                </div>
+                <div class="movie-info">
+                    <h3 class="movie-title">Qarib Qarib Singlle</h3>
+                    <p class="movie-synopsis">
+                        Jaya, a reserved woman living a quiet life, meets the free-spirited and poetic Yogi through a
+                        dating app.
+                        What starts as an awkward online connection turns into an adventurous journey across India as
+                        they travel to meet Yogi's ex-girlfriends.
+                        Along the way, their contrasting personalities clash and complement each other in the most
+                        surprising ways.
+                        It's a charming film about opening up to love again and discovering that the best connections
+                        happen when you least expect them.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============ PAGE 2: Dinner Instructions ============ -->
+    <div id="page-dinner" class="page">
+        <div class="dinner-container">
+            <div class="sparkle-border">
+                <h1 class="dinner-title">
+                    <span class="script-font">Perfect Choice, Tri!</span> ✨
+                </h1>
+                <p class="selected-movie-name" id="selectedMovieName"></p>
+            </div>
+
+            <div class="dinner-card">
+                <div class="dinner-emoji">🍽️</div>
+                <h2 class="dinner-heading">Time to Get Ready for Our Date!</h2>
+                <p class="dinner-description">
+                    Here's our plan for the cozy virtual dinner date tonight:
+                </p>
+
+                <div class="steps-container">
+                    <div class="step" style="--delay: 0.2s">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h3>🍲 Warm Bowl of Soup</h3>
+                            <p>Start by getting yourself a warm, comforting bowl of soup. I'll be sipping on warm milk
+                                on my end! Our little appetizer moment 😊</p>
+                        </div>
+                    </div>
+
+                    <div class="step" style="--delay: 0.4s">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h3>🍛 Homemade Dinner</h3>
+                            <p>Then grab your delicious homemade Indian food! I'll have my trusty Maggi ready over here.
+                                Virtual dinner date = still the best date 💕</p>
+                        </div>
+                    </div>
+
+                    <div class="step" style="--delay: 0.6s">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h3>🛋️ Blanket & Cuddle Mode</h3>
+                            <p>Get your blanket nice and warm! We're watching <strong id="movieNameInStep"></strong>
+                                together and cuddling the night away 🥰</p>
+                        </div>
+                    </div>
+
+                    <div class="step" style="--delay: 0.8s">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h3>🎲 Spanking, Reading & Sleeping</h3>
+                            <p>Yesterday could not get the Spanking done but no worries today Carcassonne can be played
+                                & your spanking resumed. Once done get in my chest, lets read for a bit and then sleep!
+                                Well I could turn on my Winnie the Pooh mode on post reading too😘</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="love-note">
+                    <p class="love-text">
+                        <span class="script-font">I love you, Tri</span> 💝
+                    </p>
+                    <p class="love-subtext">— Your Roots 🌱</p>
+                </div>
+            </div>
+
+            <button class="back-btn" onclick="goBack()">← Back to Movies</button>
+        </div>
+    </div>
+
+    <!-- Icon in bottom-left corner -->
+    <div class="corner-icon">
+        <img src="images/icon.png" alt="5 Mins Services Inc." class="corner-icon-img">
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
